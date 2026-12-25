@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shail Patel, AI engineer</title>
-<meta name="claude:search" content="Portfolio website of Shail Patel, an AI engineer. A giant name sits above a cartoon portrait on a moving blue and mint background, with a summary and buttons to view the resume, projects and work. Six projects stack as full-screen colour panels, followed by four jobs on a timeline that draws itself, skills, and a chat about the work. Highly animated, in coral, navy and white.">
+<meta name="claude:search" content="Portfolio website of Shail Patel, an AI engineer. A giant name sits above a photo on a moving blue and mint background, with a summary and buttons to view the resume, projects and work. Six projects stack as full-screen colour panels, followed by four jobs on a timeline that draws itself, skills, and a chat about the work. Highly animated, in coral, navy and white.">
 <meta name="description" content="Shail Patel is an AI engineer in New Jersey with 5+ years of full-stack experience. See six projects, work history and resume.">
 <meta name="author" content="Shail Patel">
 <meta name="theme-color" content="#8fc7ff">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/shail-cartoon.svg" as="image" type="image/svg+xml">
+<link rel="preload" href="images/shail-suit.webp" as="image">
 <script>
   // Before first paint: theme choice, and whether this visitor wants motion.
   { const h = document.documentElement; let t, m; try { t = localStorage.getItem('theme'); m = localStorage.getItem('motion'); } catch {}
@@ -88,8 +88,17 @@ html:not(.anim) #motion { display: none; }
 .side.r .acts { flex-direction: column; }
 .over { position: relative; z-index: 2; background: var(--page); border-radius: 2.25rem 2.25rem 0 0; margin-top: -2.25rem; }
 
-.sum { display: grid; gap: clamp(1.5rem, 4vw, 3rem); } .sum > div { display: grid; gap: 1.25rem; max-width: 46rem; margin-left: auto; font-size: clamp(1.0625rem, 1.3vw, 1.25rem); }
-.sum .big { font: 700 clamp(1.6rem, 3vw, 2.7rem)/1.12 var(--display); letter-spacing: -.03em; text-wrap: balance; }
+.sum { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 3.5rem) clamp(2rem, 5vw, 5rem); }
+.sum h2 { grid-column: 1 / -1; }
+.glance { position: relative; overflow: hidden; isolation: isolate; display: flex; flex-direction: column; gap: 1.75rem; padding: clamp(1.5rem, 2.6vw, 2.5rem); border-radius: 2.25rem; background: radial-gradient(70% 60% at 10% 10%, #7ff0d2, transparent), #9fd2ff; color: var(--navy); --ink: #101a3a; --page: #fff; --h: #fff; }
+.glance .flow { z-index: -1; }
+.glance dl { flex: 1; display: flex; flex-direction: column; justify-content: space-between; gap: 1.1rem; }
+.glance dl > div { border-top: 2px solid rgb(16 26 58 / .22); padding-top: .9rem; }
+.glance dd { font: 700 clamp(1.15rem, 1.6vw, 1.45rem)/1.25 var(--display); letter-spacing: -.02em; text-wrap: balance; }
+.glance .acts .btn { flex: 1 1 9rem; padding-inline: 1rem; }
+.story { display: grid; gap: clamp(1.5rem, 2.4vw, 2.1rem); font-size: clamp(1.0625rem, 1.2vw, 1.1875rem); }
+.story .big { font: 700 clamp(1.6rem, 2.8vw, 2.6rem)/1.12 var(--display); letter-spacing: -.03em; text-wrap: balance; }
+.story h3 { font-size: 1.35rem; letter-spacing: -.02em; margin-bottom: .5rem; }
 /* Moving bands */
 .mq { overflow: hidden; padding: clamp(1.1rem, 2.4vw, 2rem) 0; font: 800 clamp(2rem, 5.4vw, 4.8rem)/1.1 var(--display); letter-spacing: -.045em; white-space: nowrap; }
 .run { display: inline-flex; align-items: center; will-change: transform; }
@@ -199,7 +208,7 @@ dialog img { width: 100%; }
   .pic { width: min(100%, 30rem); margin: auto auto 0; transform: none; padding-top: 1.5rem; }
   .pic img { transform: translateY(calc(var(--p, 0) * 10%)); }
   .nums { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .jobs > li, .ask, .skills dl > div, .edu { grid-template-columns: minmax(0, 1fr); }
+  .sum, .jobs > li, .ask, .skills dl > div, .edu { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* ---------- Motion. Only with .anim on <html>; the page is complete without it ---------- */
@@ -250,7 +259,7 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
     <p class="role">AI engineer with 5+ years of software experience</p>
     <p>I build AI agents, document search and the full-stack products around them.</p>
   </div>
-  <div class="pic"><img src="images/shail-cartoon.svg" width="920" height="920" alt="Cartoon portrait of Shail Patel in a navy suit and blue tie"></div>
+  <div class="pic"><img src="images/shail-suit.webp" width="864" height="864" alt="Shail Patel in a black suit, white shirt and blue tie"></div>
   <div class="side r">
     <p>Based in South Plainfield, New Jersey, and looking for full-time AI engineering roles.</p>
     <div class="acts"><button class="btn" type="button" data-view data-mag>View resume</button><a class="btn line" href="#projects" data-mag>See my projects</a><a class="btn line" href="#experience" data-mag>See my work</a></div>
@@ -260,9 +269,29 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
 <div class="over">
 <section class="band sum" id="summary">
   <h2 data-split>Summary</h2>
-  <div><p class="big">I’m an AI engineer with 5+ years of experience building and running production software.</p>
-  <p>I build AI agents, retrieval (RAG) apps and machine learning models with Python, LangGraph and the Claude, OpenAI and Gemini APIs. I also build everything around them: React and TypeScript interfaces, Java Spring Boot and Node.js services, and the tests and deployment that keep them running.</p>
-  <p>My professional background is in fintech, where the services I own handle more than 100,000 requests a day. I hold an M.S. in Computer Science from New York Institute of Technology.</p></div>
+  <aside class="glance" aria-labelledby="gl">
+    <canvas class="flow" aria-hidden="true"></canvas>
+    <h3 id="gl">At a glance</h3>
+    <dl>
+      <div><dt>Looking for</dt><dd>Full-time AI engineering roles</dd></div>
+      <div><dt>Now</dt><dd>Full Stack Developer at Creative Software Solution</dd></div>
+      <div><dt>Experience</dt><dd>5+ years in software</dd></div>
+      <div><dt>Education</dt><dd>M.S. in Computer Science, New York Institute of Technology</dd></div>
+      <div><dt>Based in</dt><dd>South Plainfield, New Jersey</dd></div>
+    </dl>
+    <div class="acts"><button class="btn" type="button" data-view data-mag>View resume</button><a class="btn line" href="#contact" data-mag>Contact me</a></div>
+  </aside>
+  <div class="story">
+    <p class="big">I’m an AI engineer with 5+ years of experience building and running production software.</p>
+    <div><h3>What I build with AI</h3>
+    <p>I build agents that use tools, apps that answer questions from documents (RAG), and machine learning models for prediction. My projects include eight LangGraph agents that replan home care, a stock research tool that drops any claim it can’t find in the source, and a fraud model that scores insurance claims in bulk.</p></div>
+    <div><h3>How I keep it reliable</h3>
+    <p>My agents suggest and people decide. I add approval steps before anything changes, check quotes and numbers against the original document, and test for prompt injection as well as ordinary bugs.</p></div>
+    <div><h3>The full-stack side</h3>
+    <p>My professional work is in fintech and customer-facing web apps. I build React and TypeScript interfaces used by more than 10,000 people a month, and I own five Java Spring Boot services behind them. I take features from API design through testing, launch and on-call support.</p></div>
+    <div><h3>Working with people</h3>
+    <p>I work closely with product and design teams, and three frontend teams use the component library I built. As a teaching assistant during my master’s degree, I mentored 60 programming students.</p></div>
+  </div>
 </section>
 <section class="band" aria-label="How I work">
   <p class="state" id="state">I treat a model’s output like any other untrusted input. Check it, log it, test it, and keep a person in charge of anything that matters.</p>
@@ -650,7 +679,7 @@ if (root.classList.contains('anim')) {
     if (!e.isIntersecting && e.boundingClientRect.top > 0) return;
     e.target.classList.add('in'); show.unobserve(e.target); if (e.target.dataset.n !== undefined) count(e.target);
   }), { rootMargin: '0px 0px -3% 0px' });
-  all('.lede, .panel .txt > :not(ul):not(.vh), .did > li, .tags > li, figcaption, .who, .jobs .say, .edu > *, .skills dl > div, .chat, .contact .acts > *, .mail, .nums span').forEach((el) => {
+  all('.lede, .story > *, .glance > :not(canvas):not(dl), .glance dl > div, .panel .txt > :not(ul):not(.vh), .did > li, .tags > li, figcaption, .who, .jobs .say, .edu > *, .skills dl > div, .chat, .contact .acts > *, .mail, .nums span').forEach((el) => {
     el.classList.add('wait'); el.style.setProperty('--d', Math.min([...el.parentNode.children].indexOf(el), 8)); show.observe(el);
   });
   all('h2, figure, [data-n]').forEach((el) => show.observe(el));
