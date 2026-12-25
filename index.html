@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shail Patel, AI engineer</title>
-<meta name="claude:search" content="Portfolio website of Shail Patel, an AI engineer. A giant name splits around a photo on a moving coral background, with a summary and buttons to view the resume, projects and work. Six projects stack as full-screen colour panels, followed by four jobs on a timeline that draws itself, skills, and a chat about the work. Highly animated, in coral, navy and white.">
+<meta name="claude:search" content="Portfolio website of Shail Patel, an AI engineer. A giant name sits above a cartoon portrait on a moving blue and mint background, with a summary and buttons to view the resume, projects and work. Six projects stack as full-screen colour panels, followed by four jobs on a timeline that draws itself, skills, and a chat about the work. Highly animated, in coral, navy and white.">
 <meta name="description" content="Shail Patel is an AI engineer in New Jersey with 5+ years of full-stack experience. See six projects, work history and resume.">
 <meta name="author" content="Shail Patel">
-<meta name="theme-color" content="#ff6b4a">
+<meta name="theme-color" content="#8fc7ff">
 <link rel="canonical" href="https://shailpatel36.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://shailpatel36.github.io/">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/funnel-display.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/shail-cutout.webp" as="image">
+<link rel="preload" href="images/shail-cartoon.svg" as="image" type="image/svg+xml">
 <script>
   // Before first paint: theme choice, and whether this visitor wants motion.
   { const h = document.documentElement; let t, m; try { t = localStorage.getItem('theme'); m = localStorage.getItem('motion'); } catch {}
@@ -31,7 +31,7 @@
 <style>
 @font-face { font-family: "Funnel Display"; src: url(fonts/funnel-display.woff2) format("woff2"); font-weight: 400 800; font-display: swap; }
 @font-face { font-family: "Funnel Sans"; src: url(fonts/funnel-sans.woff2) format("woff2"); font-weight: 300 800; font-display: swap; }
-:root { color-scheme: light dark; --page: light-dark(#fff,#0d1430); --ink: light-dark(#101a3a,#f1f3ff); --soft: light-dark(#4c5678,#b5bddb); --line: light-dark(#d5daea,#2c3763); --tint: light-dark(#ffe9e3,#1a2450); --coral: #ff6b4a; --navy: #101a3a; --gap: max(5vw, 16px, calc((100vw - 1360px) / 2)); --display: "Funnel Display", system-ui, sans-serif; --out: cubic-bezier(.16,1,.3,1); }
+:root { color-scheme: light dark; --page: light-dark(#fff,#0d1430); --ink: light-dark(#101a3a,#f1f3ff); --soft: light-dark(#4c5678,#b5bddb); --line: light-dark(#d5daea,#2c3763); --tint: light-dark(#e3eeff,#1a2450); --pop: #5b8cff; --navy: #101a3a; --gap: max(5vw, 16px, calc((100vw - 1360px) / 2)); --display: "Funnel Display", system-ui, sans-serif; --out: cubic-bezier(.16,1,.3,1); }
 :root[data-theme="light"] { color-scheme: light; }
 :root[data-theme="dark"] { color-scheme: dark; }
 *, *::before, *::after { box-sizing: border-box; min-width: 0; }
@@ -51,7 +51,7 @@ button { cursor: pointer; }
 .skip { position: fixed; top: -5rem; left: 1rem; z-index: 60; background: var(--navy); color: #fff; padding: .7rem 1rem; }
 .skip:focus { top: 1rem; }
 .btn { position: relative; overflow: hidden; isolation: isolate; display: inline-flex; align-items: center; justify-content: center; min-height: 3.25rem; padding: .7rem 1.6rem; border: 2px solid var(--b, var(--ink)); border-radius: 99px; background: var(--b, var(--ink)); color: var(--f, var(--page)); font-weight: 600; text-decoration: none; line-height: 1.2; }
-.btn::before { content: ""; position: absolute; inset: -2px; z-index: -1; border-radius: inherit; background: var(--h, var(--coral)); transform: translateY(102%); transition: transform .45s var(--out); }
+.btn::before { content: ""; position: absolute; inset: -2px; z-index: -1; border-radius: inherit; background: var(--h, var(--pop)); transform: translateY(102%); transition: transform .45s var(--out); }
 .btn.line { background: transparent; color: var(--b, var(--ink)); }
 @media (hover: hover) { .btn:hover::before { transform: none; } .btn:hover { color: var(--hf, var(--navy)); } }
 .acts, .go { display: flex; flex-wrap: wrap; gap: .7rem; }
@@ -75,23 +75,25 @@ html:not(.anim) #motion { display: none; }
 
 /* Hero */
 .flow { position: absolute; inset: 0; width: 100%; height: 100%; }
-.hero { position: relative; height: 100svh; min-height: 40rem; overflow: hidden; color: var(--navy); background: radial-gradient(60% 70% at 15% 15%, #ffb35c, transparent), radial-gradient(60% 80% at 90% 90%, #ff4d78, transparent), var(--coral); --ink: #101a3a; --page: #fff; }
-.name { position: absolute; left: var(--gap); right: var(--gap); top: 15svh; display: flex; justify-content: space-between; font-size: min(17.2vw, 46svh); font-weight: 800; letter-spacing: -.065em; line-height: .86; }
+.hero { position: relative; height: 100svh; min-height: 36rem; --ns: min(17.2vw, 32svh); --nt: max(5rem, 12svh); --ph: min(41vw, calc((max(100svh, 36rem) - var(--nt) - var(--ns) * .9) * 1.03)); overflow: hidden; color: var(--navy); background: radial-gradient(60% 70% at 15% 15%, #7ff0d2, transparent), radial-gradient(60% 80% at 90% 90%, #5f9dff, transparent), #9fd2ff; --ink: #101a3a; --page: #fff; }
+.name { position: absolute; left: var(--gap); right: var(--gap); top: var(--nt); z-index: 1; display: flex; justify-content: space-between; font-size: var(--ns); font-weight: 800; letter-spacing: -.065em; line-height: .86; }
 .name span { display: block; padding: .04em .06em .1em 0; }
-.name .w { transform: translateX(calc(var(--p, 0) * var(--dir) * 24vw)); }
-.pic { position: absolute; left: 50%; bottom: 0; width: min(41vw, 76svh); transform: translateX(-50%); }
-.pic img { width: 100%; transform-origin: 50% 100%; transform: translate(calc(var(--mx, 0) * 14px), calc(var(--p, 0) * 6%)) scale(calc(1 + var(--p, 0) * .16)); }
-.side { position: absolute; bottom: clamp(3.4rem, 8svh, 5rem); width: min(23rem, calc(50vw - var(--gap) - min(20.5vw, 38svh) - 1.25rem)); z-index: 1; }
+.name .w { transform: translateX(calc(var(--p, 0) * var(--dir) * var(--gap) * .7)); }
+.pic { position: absolute; left: 50%; bottom: 0; width: var(--ph); transform: translateX(-50%); }
+.pic img { width: 100%; transform-origin: 50% 100%; transform: translate(calc(var(--mx, 0) * 14px), calc(var(--p, 0) * 30%)); }
+.side { position: absolute; bottom: clamp(3.4rem, 8svh, 5rem); width: min(23rem, calc(50vw - var(--gap) - var(--ph) / 2 - 1.25rem)); z-index: 1; }
 .side.l { left: var(--gap); } .side.r { right: var(--gap); }
 .role { font: 700 clamp(1.25rem, 1.7vw, 1.6rem)/1.15 var(--display); letter-spacing: -.02em; margin-bottom: .8rem; text-wrap: balance; }
 .side.r { display: grid; gap: 1.1rem; }
 .side.r .acts { flex-direction: column; }
 .over { position: relative; z-index: 2; background: var(--page); border-radius: 2.25rem 2.25rem 0 0; margin-top: -2.25rem; }
 
+.sum { display: grid; gap: clamp(1.5rem, 4vw, 3rem); } .sum > div { display: grid; gap: 1.25rem; max-width: 46rem; margin-left: auto; font-size: clamp(1.0625rem, 1.3vw, 1.25rem); }
+.sum .big { font: 700 clamp(1.6rem, 3vw, 2.7rem)/1.12 var(--display); letter-spacing: -.03em; text-wrap: balance; }
 /* Moving bands */
 .mq { overflow: hidden; padding: clamp(1.1rem, 2.4vw, 2rem) 0; font: 800 clamp(2rem, 5.4vw, 4.8rem)/1.1 var(--display); letter-spacing: -.045em; white-space: nowrap; }
 .run { display: inline-flex; align-items: center; will-change: transform; }
-.run i { width: .3em; height: .3em; margin: 0 .4em; border-radius: 50%; background: var(--coral); flex: none; }
+.run i { width: .3em; height: .3em; margin: 0 .4em; border-radius: 50%; background: var(--pop); flex: none; }
 /* clips the rotated ends */ .clip { overflow: hidden; padding: clamp(1.5rem, 4vw, 4rem) 0; }
 .tilt { background: var(--navy); color: #fff; transform: rotate(-2deg) scale(1.04); }
 
@@ -124,12 +126,12 @@ html:not(.anim) #motion { display: none; }
 figcaption { font-size: .9375rem; margin-top: 1rem; }
 
 /* Experience: a line that draws itself */
-.jobs { position: relative; margin-top: clamp(3rem, 7vw, 6rem); padding-left: clamp(2rem, 5vw, 5rem); --mark: var(--coral); }
+.jobs { position: relative; margin-top: clamp(3rem, 7vw, 6rem); padding-left: clamp(2rem, 5vw, 5rem); --mark: var(--pop); }
 .jobs::before, .jobs::after { content: ""; position: absolute; left: .55rem; top: .8rem; bottom: 0; width: 4px; border-radius: 4px; background: var(--line); }
-.jobs::after { background: var(--coral); transform: scaleY(var(--p, 1)); transform-origin: top; }
+.jobs::after { background: var(--pop); transform: scaleY(var(--p, 1)); transform-origin: top; }
 .jobs > li { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: 1.25rem clamp(1.5rem, 5vw, 5rem); padding-bottom: clamp(3.5rem, 8vw, 7rem); }
 .dot { position: absolute; z-index: 1; left: calc(clamp(2rem, 5vw, 5rem) * -1 + .55rem + 2px); top: .55rem; width: 1.5rem; height: 1.5rem; margin-left: -.75rem; border-radius: 50%; background: var(--page); border: 4px solid var(--line); transition: background .4s, border-color .4s, transform .6s var(--out); }
-.jobs .on .dot, html:not(.anim) .dot { background: var(--coral); border-color: var(--coral); } .anim .jobs .on .dot { transform: scale(1.25); }
+.jobs .on .dot, html:not(.anim) .dot { background: var(--pop); border-color: var(--pop); } .anim .jobs .on .dot { transform: scale(1.25); }
 .jobs .say { margin-top: 0; } .jobs .tags li { background: var(--tint); }
 .who { color: var(--soft); } .who h3 { color: var(--ink); }
 .who .r { color: var(--ink); font-weight: 600; font-size: 1.1875rem; margin: .9rem 0 .3rem; }
@@ -142,7 +144,7 @@ figcaption { font-size: .9375rem; margin-top: 1rem; }
 .skills { background: var(--navy); color: #fff; border-radius: 2.25rem; overflow: hidden; }
 .skills dl { margin-top: clamp(2.5rem, 6vw, 5rem); }
 .skills dl > div { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: .4rem clamp(1.5rem, 5vw, 5rem); align-items: center; padding: 1.5rem 0; border-top: 1px solid #38446f; transition: padding .5s var(--out), color .3s; }
-.skills dl > div::before { content: ""; position: absolute; inset: 0 calc(var(--gap) * -1); background: var(--coral); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--out); }
+.skills dl > div::before { content: ""; position: absolute; inset: 0 calc(var(--gap) * -1); background: var(--pop); transform: scaleY(0); transform-origin: bottom; transition: transform .45s var(--out); }
 .skills dt, .skills dd { position: relative; }
 .skills dt { font: 700 clamp(1.5rem, 3vw, 2.6rem)/1.1 var(--display); letter-spacing: -.035em; }
 @media (hover: hover) { .skills dl > div:hover { color: var(--navy); padding-left: 1.5rem; } .skills dl > div:hover::before { transform: none; } }
@@ -160,12 +162,12 @@ figcaption { font-size: .9375rem; margin-top: 1rem; }
 .chips button:hover { background: var(--ink); color: var(--page); }
 .box { display: flex; gap: .5rem; align-items: flex-end; margin-top: 1rem; }
 .box textarea { flex: 1; resize: none; min-height: 3.25rem; padding: .8rem 1.2rem; border: 1px solid var(--soft); border-radius: 1.7rem; background: var(--page); }
-.box button { width: 3.25rem; height: 3.25rem; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--coral); color: var(--navy); }
+.box button { width: 3.25rem; height: 3.25rem; display: grid; place-items: center; border: 0; border-radius: 50%; background: var(--pop); color: var(--navy); }
 .box button:disabled { opacity: .5; }
 .box svg { width: 1.4rem; fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
 .fine { font-size: .9375rem; color: var(--soft); margin-top: .75rem; }
 
-.contact { position: relative; overflow: hidden; border-radius: 2.25rem 2.25rem 0 0; min-height: 88svh; display: flex; flex-direction: column; justify-content: center; background: radial-gradient(60% 80% at 10% 90%, #ffb35c, transparent), radial-gradient(60% 80% at 90% 10%, #ff4d78, transparent), var(--coral); color: var(--navy); --ink: #101a3a; --page: #fff; --soft: #101a3a; --h: #fff; }
+.contact { position: relative; overflow: hidden; border-radius: 2.25rem 2.25rem 0 0; min-height: 88svh; display: flex; flex-direction: column; justify-content: center; background: radial-gradient(60% 80% at 10% 90%, #7ff0d2, transparent), radial-gradient(60% 80% at 90% 10%, #5f9dff, transparent), #9fd2ff; color: var(--navy); --ink: #101a3a; --page: #fff; --soft: #101a3a; --h: #fff; }
 .contact > :not(canvas) { position: relative; }
 .contact .acts { margin-top: 2rem; }
 .mail { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1.25rem; margin-top: 2rem; }
@@ -178,7 +180,7 @@ dialog.wide { width: min(85rem, calc(100vw - 1.5rem)); }
 .dbar b { margin-right: auto; font-family: var(--display); font-size: 1.15rem; }
 .dbar .btn { min-height: 2.75rem; padding: .4rem 1.2rem; }
 dialog img { width: 100%; }
-#cur { position: fixed; z-index: 50; left: 0; top: 0; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem; border-radius: 50%; display: grid; place-items: center; background: var(--coral); color: var(--navy); font-weight: 600; pointer-events: none; opacity: 0; transition: opacity .2s; }
+#cur { position: fixed; z-index: 50; left: 0; top: 0; width: 5.5rem; height: 5.5rem; margin: -2.75rem 0 0 -2.75rem; border-radius: 50%; display: grid; place-items: center; background: var(--pop); color: var(--navy); font-weight: 600; pointer-events: none; opacity: 0; transition: opacity .2s; }
 #cur.show { opacity: 1; }
 
 @media (max-width: 60rem) {
@@ -245,10 +247,10 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
   <canvas class="flow" aria-hidden="true"></canvas>
   <h1><span class="vh">Shail Patel</span><span class="name" aria-hidden="true"><span class="w" style="--dir:-1" data-split>Shail</span><span class="w" style="--dir:1" data-split>Patel</span></span></h1>
   <div class="side l">
-    <p class="role">AI engineer with a full-stack background</p>
-    <p>I build AI agents, document search and the products around them, with 5+ years of shipping fintech software in React, TypeScript and Java Spring Boot.</p>
+    <p class="role">AI engineer with 5+ years of software experience</p>
+    <p>I build AI agents, document search and the full-stack products around them.</p>
   </div>
-  <div class="pic"><img src="images/shail-cutout.webp" width="920" height="920" alt="Shail Patel in a navy suit and blue tie"></div>
+  <div class="pic"><img src="images/shail-cartoon.svg" width="920" height="920" alt="Cartoon portrait of Shail Patel in a navy suit and blue tie"></div>
   <div class="side r">
     <p>Based in South Plainfield, New Jersey, and looking for full-time AI engineering roles.</p>
     <div class="acts"><button class="btn" type="button" data-view data-mag>View resume</button><a class="btn line" href="#projects" data-mag>See my projects</a><a class="btn line" href="#experience" data-mag>See my work</a></div>
@@ -256,6 +258,12 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
 </section>
 
 <div class="over">
+<section class="band sum" id="summary">
+  <h2 data-split>Summary</h2>
+  <div><p class="big">I’m an AI engineer with 5+ years of experience building and running production software.</p>
+  <p>I build AI agents, retrieval (RAG) apps and machine learning models with Python, LangGraph and the Claude, OpenAI and Gemini APIs. I also build everything around them: React and TypeScript interfaces, Java Spring Boot and Node.js services, and the tests and deployment that keep them running.</p>
+  <p>My professional background is in fintech, where the services I own handle more than 100,000 requests a day. I hold an M.S. in Computer Science from New York Institute of Technology.</p></div>
+</section>
 <section class="band" aria-label="How I work">
   <p class="state" id="state">I treat a model’s output like any other untrusted input. Check it, log it, test it, and keep a person in charge of anything that matters.</p>
   <div class="nums">
@@ -296,7 +304,7 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
     <figure><button type="button" class="zoom" data-src="images/project-quorum.webp" aria-label="Enlarge the Quorum screenshot"><img src="images/project-quorum.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Quorum home page showing public companies as a city of green and red buildings"></button><figcaption>The live demo uses sample data.</figcaption></figure>
   </div></article>
   <span class="anchor" id="chatbot"></span>
-  <article class="proj" style="--bg:#ffcf56;--fg:#101a3a"><div class="panel">
+  <article class="proj" style="--bg:#cfc4ff;--fg:#101a3a"><div class="panel">
     <div class="txt">
       <h3>Agentic Chatbot</h3>
       <p class="say">A chatbot that uses tools, reads PDFs and asks before it acts.</p>
@@ -335,7 +343,7 @@ html:not(.anim) .run, .paused .run, .off .run { animation-play-state: paused; }
     <figure><button type="button" class="zoom" data-src="images/project-transcriber.webp" aria-label="Enlarge the Transcriber Pro screenshot"><img src="images/project-transcriber.webp" width="1280" height="800" loading="lazy" decoding="async" alt="Transcriber Pro dashboard with an upload form, a finished transcript and a history list"></button><figcaption>Shown with sample transcripts.</figcaption></figure>
   </div></article>
   <span class="anchor" id="sales"></span>
-  <article class="proj" style="--bg:#ff6b4a;--fg:#101a3a"><div class="panel">
+  <article class="proj" style="--bg:#86e8cf;--fg:#101a3a"><div class="panel">
     <div class="txt">
       <h3>Retail Sales Forecasting</h3>
       <p class="say">Compares nine models to predict what each product will sell in each store.</p>
@@ -696,7 +704,7 @@ if (root.classList.contains('anim')) {
   void main(){vec2 u=gl_FragCoord.xy/r;vec2 p=u*vec2(r.x/r.y,1.)*1.5;p+=(m-.5)*.35;
   for(float i=1.;i<4.;i++){p.x+=.55/i*sin(i*1.7*p.y+t*.55+i);p.y+=.5/i*cos(i*1.5*p.x+t*.42+i*2.);}
   float a=.5+.5*sin(p.x*1.6+p.y),b=.5+.5*sin(p.y*1.9-p.x*.7+1.4);
-  vec3 c=mix(vec3(1.,.42,.29),vec3(1.,.70,.36),smoothstep(.35,1.,a));c=mix(c,vec3(1.,.33,.48),smoothstep(.5,1.,b)*.85);c=mix(c,vec3(1.,.84,.74),smoothstep(.8,1.,a*b)*.8);
+  vec3 c=mix(vec3(.60,.81,1.),vec3(.47,.93,.81),smoothstep(.35,1.,a));c=mix(c,vec3(.40,.64,1.),smoothstep(.5,1.,b)*.85);c=mix(c,vec3(.90,.98,1.),smoothstep(.8,1.,a*b)*.8);
   gl_FragColor=vec4(c,1.);}`;
   const mouse = [.5, .5]; addEventListener('pointermove', (e) => { mouse[0] = e.clientX / innerWidth; mouse[1] = 1 - e.clientY / innerHeight; }, { passive: true });
   all('.flow').forEach((cv) => {
